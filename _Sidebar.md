@@ -1,0 +1,3 @@
+**Expressly - Text Transformation App**
+
+Expressly is your ultimate tool for transforming text effortlessly. With its intuitive interface, you can customize content by selecting the right Format, Tone, and Target Audience to match your needs. Whether you’re creating professional posts, casual chats, tweets, emails, blogs, or more, Expressly ensures your content is tailored to perfection. Powered by AI, it supports multiple platforms and styles, making it incredibly versatile. Get started in minutes—install the app, provide your text, and let Expressly generate polished, shareable content with just a few clicks.
